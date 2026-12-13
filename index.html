@@ -1,1 +1,605 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <title>My Khe International Dental Clinic — Da Nang, Vietnam</title> <meta name="description" content="Modern dental implants, crowns, veneers & teeth whitening in Da Nang near My Khe Beach. Transparent USD & VND pricing, English & Russian speaking doctors." /> <!-- Микроразметка Schema.org для ChatGPT, Perplexity и Gemini (GEO) --> <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "Dentist", "name": "My Khe International Dental Clinic", "address": { "@type": "PostalAddress", "streetAddress": "128 Vo Nguyen Giap, Ngu Hanh Son", "addressLocality": "Da Nang", "addressCountry": "VN" }, "telephone": "+84905123456", "priceRange": "$$", "openingHours": "Mo-Su 08:00-20:00", "availableLanguage": ["English", "Vietnamese", "Russian"], "makesOffer": [ { "@type": "Offer", "name": "Dental Implant (Korean / Swiss)", "price": "650", "priceCurrency": "USD" }, { "@type": "Offer", "name": "E.max Porcelain Veneer (per tooth)", "price": "320", "priceCurrency": "USD" }, { "@type": "Offer", "name": "Zirconia Dental Crown (per tooth)", "price": "220", "priceCurrency": "USD" }, { "@type": "Offer", "name": "Laser Teeth Whitening", "price": "120", "priceCurrency": "USD" }, { "@type": "Offer", "name": "Ultrasonic Scaling & Airflow Cleaning", "price": "35", "priceCurrency": "USD" } ] } </script> <style> :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --primary: #0d9488; --primary-dark: #0f766e; --accent: #f0fdfa; --border: #e2e8f0; } * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; } .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; } /* Header */ header { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; } .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; } .logo { font-weight: 800; font-size: 1.2rem; color: var(--primary); } .lang-switch { display: flex; gap: 6px; } .lang-btn { border: 1px solid var(--border); background: #fff; padding: 6px 12px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.85rem; transition: 0.2s; } .lang-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); } /* Hero */ .hero { padding: 64px 0 48px; text-align: center; background: linear-gradient(180deg, #f0fdfa 0%, #f8fafc 100%); } .badge { display: inline-block; background: #ccfbf1; color: var(--primary-dark); padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; } .hero h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 16px; max-width: 780px; margin-inline: auto; } .hero p { color: var(--muted); font-size: 1.1rem; max-width: 640px; margin: 0 auto 28px; } .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; } .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.2s; } .btn svg { flex-shrink: 0; } .btn-wa { background: #16a34a; color: #fff; } .btn-wa:hover { background: #15803d; } .btn-zalo { background: #0068ff; color: #fff; } .btn-zalo:hover { background: #0052cc; } /* Stats */ .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0 56px; } .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; text-align: center; } .stat-num { font-size: 1.6rem; font-weight: 800; color: var(--primary); } .stat-label { font-size: 0.9rem; color: var(--muted); } /* Pricing */ .section-title { font-size: 1.8rem; margin-bottom: 8px; text-align: center; } .section-sub { color: var(--muted); text-align: center; margin-bottom: 32px; } .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 64px; } .price-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; } .price-card h3 { font-size: 1.15rem; margin-bottom: 8px; } .price-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 20px; } .price-tag { border-top: 1px solid var(--border); padding-top: 14px; display: flex; justify-content: space-between; align-items: baseline; } .usd { font-size: 1.35rem; font-weight: 800; color: var(--primary); } .vnd { font-size: 0.85rem; color: var(--muted); font-weight: 600; } /* Footer */ footer { background: #0f172a; color: #cbd5e1; padding: 40px 0; text-align: center; font-size: 0.9rem; } footer a { color: #5eead4; text-decoration: none; } </style> </head> <body> <header> <div class="container nav"> <div class="logo">🦷 My Khe Dental</div> <div class="lang-switch"> <button class="lang-btn active" onclick="setLang('en', this)">EN</button> <button class="lang-btn" onclick="setLang('vi', this)">VI</button> <button class="lang-btn" onclick="setLang('ru', this)">RU</button> </div> </div> </header> <section class="hero"> <div class="container"> <div class="badge" data-i18n="badge">★ 4.9 Google Rating (340+ Reviews) • Da Nang</div> <h1 data-i18n="title">International Dental Care Near My Khe Beach</h1> <p data-i18n="subtitle">Swiss & Korean implants, E.max veneers, and painless hygiene. Transparent upfront pricing with zero hidden tourist fees.</p> <div class="cta-group"> <!-- Правильная ссылка WhatsApp с кодом +84 и готовым текстом --> <a class="btn btn-wa" href="https://wa.me/84905123456?text=Hello!%20I%20would%20like%20to%20book%20a%20dental%20consultation%20in%20Da%20Nang." target="_blank" rel="noopener noreferrer"> <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.141-.203-1.219-1.625-1.219-3.109 0-1.484.766-2.203 1.047-2.516.266-.297.594-.375.797-.375.203 0 .391.016.563.016.188 0 .438-.063.672.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.094.188-.219.797-.938 1.016-1.25.219-.313.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/></svg> WhatsApp (+84) </a> <a class="btn btn-zalo" href="https://zalo.me/0905123456" target="_blank" rel="noopener noreferrer"> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.03 2 11c0 2.52 1.153 4.797 3.005 6.433L4.15 21.37a.5.5 0 0 0 .703.562l3.874-1.883A10.7 10.7 0 0 0 12 20c5.523 0 10-4.03 10-9s-4.477-9-10-9Z" fill="currentColor"/><path d="M8.2 8.5h7.6l-7.6 5.5h7.6" stroke="#0068ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg> Chat on Zalo </a> </div> </div> </section> <div class="container"> <div class="stats"> <div class="stat-card"> <div class="stat-num">15 min</div> <div class="stat-label" data-i18n="stat1">From Da Nang Airport</div> </div> <div class="stat-card"> <div class="stat-num">3D CT</div> <div class="stat-label" data-i18n="stat2">Digital Scanner & X-Ray</div> </div> <div class="stat-card"> <div class="stat-num">10 Yrs</div> <div class="stat-label" data-i18n="stat3">International Implant Warranty</div> </div> <div class="stat-card"> <div class="stat-num">08:00–20:00</div> <div class="stat-label" data-i18n="stat4">Open Daily (Incl. Weekends)</div> </div> </div> <h2 class="section-title" data-i18n="priceTitle">Transparent Treatment Pricing</h2> <p class="section-sub" data-i18n="priceSub">Free initial 3D check-up & treatment plan in English, Vietnamese, or Russian</p> <div class="price-grid"> <div class="price-card"> <div> <h3 data-i18n="p1t">Dental Implant (Full Package)</h3> <p data-i18n="p1d">Includes Korean Osstem or Swiss Straumann fixture, abutment, and zirconia crown.</p> </div> <div class="price-tag"> <span class="usd">from $650</span> <span class="vnd">~16,500,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p2t">E.max Porcelain Veneers</h3> <p data-i18n="p2d">Ultra-thin German ceramic veneers crafted in 48 hours with digital smile design.</p> </div> <div class="price-tag"> <span class="usd">$320 / tooth</span> <span class="vnd">~8,100,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p5t">Zirconia & Ceramic Crowns</h3> <p data-i18n="p5d">Durable metal-free German zirconia or E.max crowns with natural translucency and 3D fit.</p> </div> <div class="price-tag"> <span class="usd">from $220</span> <span class="vnd">~5,600,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p3t">Laser Teeth Whitening</h3> <p data-i18n="p3d">60-minute Philips Zoom cold-light session. Up to 6 shades brighter without sensitivity.</p> </div> <div class="price-tag"> <span class="usd">$120</span> <span class="vnd">~3,050,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p4t">Airflow Cleaning & Checkup</h3> <p data-i18n="p4d">Gentle ultrasonic tartar removal, polishing, and full intraoral camera exam.</p> </div> <div class="price-tag"> <span class="usd">$35</span> <span class="vnd">~890,000 VND</span> </div> </div> </div> </div> <footer> <div class="container"> <p>128 Vo Nguyen Giap, Ngu Hanh Son, Da Nang, Vietnam • Open 08:00 - 20:00</p> <p style="margin-top: 8px;">Demo Prototype Built by <a href="https://verblike.com" target="_blank">Verblike</a> • Hosted at $0 on Cloudflare Pages</p> </div> </footer> <script> const dict = { en: { badge: "★ 4.9 Google Rating (340+ Reviews) • Da Nang", title: "International Dental Care Near My Khe Beach", subtitle: "Swiss & Korean implants, E.max veneers, and painless hygiene. Transparent upfront pricing with zero hidden tourist fees.", stat1: "From Da Nang Airport", stat2: "Digital Scanner & X-Ray", stat3: "International Implant Warranty", stat4: "Open Daily (Incl. Weekends)", priceTitle: "Transparent Treatment Pricing", priceSub: "Free initial 3D check-up & treatment plan in English, Vietnamese, or Russian", p1t: "Dental Implant (Full Package)", p1d: "Includes Korean Osstem or Swiss Straumann fixture, abutment, and zirconia crown.", p2t: "E.max Porcelain Veneers", p2d: "Ultra-thin German ceramic veneers crafted in 48 hours with digital smile design.", p5t: "Zirconia & Ceramic Crowns", p5d: "Durable metal-free German zirconia or E.max crowns with natural translucency and 3D fit.", p3t: "Laser Teeth Whitening", p3d: "60-minute Philips Zoom cold-light session. Up to 6 shades brighter without sensitivity.", p4t: "Airflow Cleaning & Checkup", p4d: "Gentle ultrasonic tartar removal, polishing, and full intraoral camera exam." }, vi: { badge: "★ 4.9 Đánh giá Google (340+ Nhận xét) • Đà Nẵng", title: "Nha Khoa Quốc Tế Gần Biển Mỹ Khê", subtitle: "Trồng răng Implant Thụy Sĩ & Hàn Quốc, dán sứ E.max và chăm sóc răng miệng không đau. Bảng giá minh bạch.", stat1: "Từ Sân bay Đà Nẵng", stat2: "Chụp phim CT 3D Kỹ thuật số", stat3: "Bảo hành Implant Quốc tế", stat4: "Mở cửa cả tuần (08:00–20:00)", priceTitle: "Bảng Giá Dịch Vụ Minh Bạch", priceSub: "Miễn phí khám tổng quát 3D & tư vấn phác đồ điều trị bằng tiếng Việt, Anh, Nga", p1t: "Trồng Răng Implant Trọn Gói", p1d: "Bao gồm trụ Osstem (Hàn Quốc) hoặc Straumann (Thụy Sĩ), khớp nối và mão răng toàn sứ.", p2t: "Dán Sứ Thẩm Mỹ E.max", p2d: "Mặt dán sứ siêu mỏng của Đức hoàn thiện trong 48 giờ với công nghệ thiết kế nụ cười.", p5t: "Bọc Răng Sứ Zirconia & E.max", p5d: "Mão răng toàn sứ Đức bền đẹp, màu sắc tự nhiên, chế tác chuẩn xác bằng công nghệ 3D.", p3t: "Tẩy Trắng Răng Laser", p3d: "Liệu trình 60 phút công nghệ ánh sáng lạnh, bật tông rõ rệt và không ê buốt.", p4t: "Cạo Vôi Răng & Khám Tổng Quát", p4d: "Làm sạch mảng bám bằng sóng siêu âm nhẹ nhàng kết hợp nội soi răng miệng." }, ru: { badge: "★ 4.9 Рейтинг Google (340+ отзывов) • Дананг", title: "Международная стоматология у пляжа My Khe", subtitle: "Швейцарские и корейские импланты, виниры E.max и безболезненная гигиена. Открытый прайс без скрытых наценок для туристов.", stat1: "От аэропорта Дананга", stat2: "3D КТ-сканер и рентген", stat3: "Международная гарантия", stat4: "Без выходных (08:00–20:00)", priceTitle: "Открытый прайс-лист на лечение", priceSub: "Бесплатный первичный осмотр и план лечения на русском, английском и вьетнамском", p1t: "Имплантация под ключ", p1d: "Включает корейский Osstem или швейцарский Straumann, абатмент и циркониевую коронку.", p2t: "Керамические виниры E.max", p2d: "Ультратонкие немецкие виниры за 48 часов с цифровым моделированием улыбки.", p5t: "Установка зубных коронок", p5d: "Безметалловые коронки из немецкого циркония или E.max с естественной эстетикой и 3D-подгонкой.", p3t: "Лазерное отбеливание зубов", p3d: "Сеанс 60 минут холодным светом Philips Zoom. Осветление до 6 тонов без чувствительности.", p4t: "Чистка Airflow и диагностика", p4d: "Бережное ультразвуковое удаление камня, полировка и осмотр интраоральной камерой." } }; function setLang(lang, btn) { document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active')); btn.classList.add('active'); document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.getAttribute('data-i18n'); if (dict[lang][key]) el.textContent = dict[lang][key]; }); } </script> </body> </html>
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8" /> <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <title>My Khe International Dental Clinic — Da Nang, Vietnam</title> <meta name="description" content="Modern dental implants, crowns, veneers & teeth whitening in Da Nang near My Khe Beach. Transparent USD & VND pricing, English & Russian speaking doctors." /> <!-- Микроразметка Schema.org для ChatGPT, Perplexity и Gemini (GEO) --> <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "Dentist", "name": "My Khe International Dental Clinic", "address": { "@type": "PostalAddress", "streetAddress": "128 Vo Nguyen Giap, Ngu Hanh Son", "addressLocality": "Da Nang", "addressCountry": "VN" }, "telephone": "+84905123456", "priceRange": "$$", "openingHours": "Mo-Su 08:00-20:00", "availableLanguage": ["English", "Vietnamese", "Russian"], "makesOffer": [ { "@type": "Offer", "name": "Dental Implant (Korean / Swiss)", "price": "650", "priceCurrency": "USD" }, { "@type": "Offer", "name": "E.max Porcelain Veneer (per tooth)", "price": "320", "priceCurrency": "USD" }, { "@type": "Offer", "name": "Zirconia Dental Crown (per tooth)", "price": "220", "priceCurrency": "USD" }, { "@type": "Offer", "name": "Laser Teeth Whitening", "price": "120", "priceCurrency": "USD" }, { "@type": "Offer", "name": "Ultrasonic Scaling & Airflow Cleaning", "price": "35", "priceCurrency": "USD" } ] } </script> <style> :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --primary: #0d9488; --primary-dark: #0f766e; --accent: #f0fdfa; --border: #e2e8f0; } * { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; } .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; } /* Header */ header { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; } .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; } .logo { font-weight: 800; font-size: 1.2rem; color: var(--primary); } .lang-switch { display: flex; gap: 6px; } .lang-btn { border: 1px solid var(--border); background: #fff; padding: 6px 12px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.85rem; transition: 0.2s; } .lang-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); } /* Hero */ .hero { padding: 64px 0 48px; text-align: center; background: linear-gradient(180deg, #f0fdfa 0%, #f8fafc 100%); } .badge { display: inline-block; background: #ccfbf1; color: var(--primary-dark); padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 16px; } .hero h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 16px; max-width: 780px; margin-inline: auto; } .hero p { color: var(--muted); font-size: 1.1rem; max-width: 640px; margin: 0 auto 28px; } .cta-group { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; } .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.2s; } .btn svg { flex-shrink: 0; } .btn-wa { background: #16a34a; color: #fff; } .btn-wa:hover { background: #15803d; } .btn-zalo { background: #0068ff; color: #fff; } .btn-zalo:hover { background: #0052cc; } /* Stats */ .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0 56px; } .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; text-align: center; } .stat-num { font-size: 1.6rem; font-weight: 800; color: var(--primary); } .stat-label { font-size: 0.9rem; color: var(--muted); } /* Pricing */ .section-title { font-size: 1.8rem; margin-bottom: 8px; text-align: center; } .section-sub { color: var(--muted); text-align: center; margin-bottom: 32px; } .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-bottom: 64px; } .price-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; } .price-card h3 { font-size: 1.15rem; margin-bottom: 8px; } .price-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 20px; } .price-tag { border-top: 1px solid var(--border); padding-top: 14px; display: flex; justify-content: space-between; align-items: baseline; } .usd { font-size: 1.35rem; font-weight: 800; color: var(--primary); } .vnd { font-size: 0.85rem; color: var(--muted); font-weight: 600; } /* Footer */ footer { background: #0f172a; color: #cbd5e1; padding: 40px 0; text-align: center; font-size: 0.9rem; } footer a { color: #5eead4; text-decoration: none; } </style> </head> <body> <header> <div class="container nav"> <div class="logo">🦷 My Khe Dental</div> <div class="lang-switch"> <button class="lang-btn active" onclick="setLang('en', this)">EN</button> <button class="lang-btn" onclick="setLang('vi', this)">VI</button> <button class="lang-btn" onclick="setLang('ru', this)">RU</button> </div> </div> </header> <section class="hero"> <div class="container"> <div class="badge" data-i18n="badge">★ 4.9 Google Rating (340+ Reviews) • Da Nang</div> <h1 data-i18n="title">International Dental Care Near My Khe Beach</h1> <p data-i18n="subtitle">Swiss & Korean implants, E.max veneers, and painless hygiene. Transparent upfront pricing with zero hidden tourist fees.</p> <div class="cta-group"> <!-- Правильная ссылка WhatsApp с кодом +84 и готовым текстом --> <a class="btn btn-wa" href="https://wa.me/84905123456?text=Hello!%20I%20would%20like%20to%20book%20a%20dental%20consultation%20in%20Da%20Nang." target="_blank" rel="noopener noreferrer"> <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.141-.203-1.219-1.625-1.219-3.109 0-1.484.766-2.203 1.047-2.516.266-.297.594-.375.797-.375.203 0 .391.016.563.016.188 0 .438-.063.672.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.172-.328.391-.469.531-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.094.188-.219.797-.938 1.016-1.25.219-.313.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/></svg> WhatsApp (+84) </a> <a class="btn btn-zalo" href="https://zalo.me/0905123456" target="_blank" rel="noopener noreferrer"> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C6.477 2 2 6.03 2 11c0 2.52 1.153 4.797 3.005 6.433L4.15 21.37a.5.5 0 0 0 .703.562l3.874-1.883A10.7 10.7 0 0 0 12 20c5.523 0 10-4.03 10-9s-4.477-9-10-9Z" fill="currentColor"/><path d="M8.2 8.5h7.6l-7.6 5.5h7.6" stroke="#0068ff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg> Chat on Zalo </a> </div> </div> </section> <div class="container"> <div class="stats"> <div class="stat-card"> <div class="stat-num">15 min</div> <div class="stat-label" data-i18n="stat1">From Da Nang Airport</div> </div> <div class="stat-card"> <div class="stat-num">3D CT</div> <div class="stat-label" data-i18n="stat2">Digital Scanner & X-Ray</div> </div> <div class="stat-card"> <div class="stat-num">10 Yrs</div> <div class="stat-label" data-i18n="stat3">International Implant Warranty</div> </div> <div class="stat-card"> <div class="stat-num">08:00–20:00</div> <div class="stat-label" data-i18n="stat4">Open Daily (Incl. Weekends)</div> </div> </div> <h2 class="section-title" data-i18n="priceTitle">Transparent Treatment Pricing</h2> <p class="section-sub" data-i18n="priceSub">Free initial 3D check-up & treatment plan in English, Vietnamese, or Russian</p> <div class="price-grid"> <div class="price-card"> <div> <h3 data-i18n="p1t">Dental Implant (Full Package)</h3> <p data-i18n="p1d">Includes Korean Osstem or Swiss Straumann fixture, abutment, and zirconia crown.</p> </div> <div class="price-tag"> <span class="usd">from $650</span> <span class="vnd">~16,500,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p2t">E.max Porcelain Veneers</h3> <p data-i18n="p2d">Ultra-thin German ceramic veneers crafted in 48 hours with digital smile design.</p> </div> <div class="price-tag"> <span class="usd">$320 / tooth</span> <span class="vnd">~8,100,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p5t">Zirconia & Ceramic Crowns</h3> <p data-i18n="p5d">Durable metal-free German zirconia or E.max crowns with natural translucency and 3D fit.</p> </div> <div class="price-tag"> <span class="usd">from $220</span> <span class="vnd">~5,600,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p3t">Laser Teeth Whitening</h3> <p data-i18n="p3d">60-minute Philips Zoom cold-light session. Up to 6 shades brighter without sensitivity.</p> </div> <div class="price-tag"> <span class="usd">$120</span> <span class="vnd">~3,050,000 VND</span> </div> </div> <div class="price-card"> <div> <h3 data-i18n="p4t">Airflow Cleaning & Checkup</h3> <p data-i18n="p4d">Gentle ultrasonic tartar removal, polishing, and full intraoral camera exam.</p> </div> <div class="price-tag"> <span class="usd">$35</span> <span class="vnd">~890,000 VND</span> </div> </div> </div> </div> <footer> <div class="container"> <p>128 Vo Nguyen Giap, Ngu Hanh Son, Da Nang, Vietnam • Open 08:00 - 20:00</p> <p style="margin-top: 8px;">Demo Prototype Built by <a href="https://verblike.com" target="_blank">Verblike</a> • Hosted at $0 on Cloudflare Pages</p> </div> </footer> <script> const dict = { en: { badge: "★ 4.9 Google Rating (340+ Reviews) • Da Nang", title: "International Dental Care Near My Khe Beach", subtitle: "Swiss & Korean implants, E.max veneers, and painless hygiene. Transparent upfront pricing with zero hidden tourist fees.", stat1: "From Da Nang Airport", stat2: "Digital Scanner & X-Ray", stat3: "International Implant Warranty", stat4: "Open Daily (Incl. Weekends)", priceTitle: "Transparent Treatment Pricing", priceSub: "Free initial 3D check-up & treatment plan in English, Vietnamese, or Russian", p1t: "Dental Implant (Full Package)", p1d: "Includes Korean Osstem or Swiss Straumann fixture, abutment, and zirconia crown.", p2t: "E.max Porcelain Veneers", p2d: "Ultra-thin German ceramic veneers crafted in 48 hours with digital smile design.", p5t: "Zirconia & Ceramic Crowns", p5d: "Durable metal-free German zirconia or E.max crowns with natural translucency and 3D fit.", p3t: "Laser Teeth Whitening", p3d: "60-minute Philips Zoom cold-light session. Up to 6 shades brighter without sensitivity.", p4t: "Airflow Cleaning & Checkup", p4d: "Gentle ultrasonic tartar removal, polishing, and full intraoral camera exam." }, vi: { badge: "★ 4.9 Đánh giá Google (340+ Nhận xét) • Đà Nẵng", title: "Nha Khoa Quốc Tế Gần Biển Mỹ Khê", subtitle: "Trồng răng Implant Thụy Sĩ & Hàn Quốc, dán sứ E.max và chăm sóc răng miệng không đau. Bảng giá minh bạch.", stat1: "Từ Sân bay Đà Nẵng", stat2: "Chụp phim CT 3D Kỹ thuật số", stat3: "Bảo hành Implant Quốc tế", stat4: "Mở cửa cả tuần (08:00–20:00)", priceTitle: "Bảng Giá Dịch Vụ Minh Bạch", priceSub: "Miễn phí khám tổng quát 3D & tư vấn phác đồ điều trị bằng tiếng Việt, Anh, Nga", p1t: "Trồng Răng Implant Trọn Gói", p1d: "Bao gồm trụ Osstem (Hàn Quốc) hoặc Straumann (Thụy Sĩ), khớp nối và mão răng toàn sứ.", p2t: "Dán Sứ Thẩm Mỹ E.max", p2d: "Mặt dán sứ siêu mỏng của Đức hoàn thiện trong 48 giờ với công nghệ thiết kế nụ cười.", p5t: "Bọc Răng Sứ Zirconia & E.max", p5d: "Mão răng toàn sứ Đức bền đẹp, màu sắc tự nhiên, chế tác chuẩn xác bằng công nghệ 3D.", p3t: "Tẩy Trắng Răng Laser", p3d: "Liệu trình 60 phút công nghệ ánh sáng lạnh, bật tông rõ rệt và không ê buốt.", p4t: "Cạo Vôi Răng & Khám Tổng Quát", p4d: "Làm sạch mảng bám bằng sóng siêu âm nhẹ nhàng kết hợp nội soi răng miệng." }, ru: { badge: "★ 4.9 Рейтинг Google (340+ отзывов) • Дананг", title: "Международная стоматология у пляжа My Khe", subtitle: "Швейцарские и корейские импланты, виниры E.max и безболезненная гигиена. Открытый прайс без скрытых наценок для туристов.", stat1: "От аэропорта Дананга", stat2: "3D КТ-сканер и рентген", stat3: "Международная гарантия", stat4: "Без выходных (08:00–20:00)", priceTitle: "Открытый прайс-лист на лечение", priceSub: "Бесплатный первичный осмотр и план лечения на русском, английском и вьетнамском", p1t: "Имплантация под ключ", p1d: "Включает корейский Osstem или швейцарский Straumann, абатмент и циркониевую коронку.", p2t: "Керамические виниры E.max", p2d: "Ультратонкие немецкие виниры за 48 часов с цифровым моделированием улыбки.", p5t: "Установка зубных коронок", p5d: "Безметалловые коронки из немецкого циркония или E.max с естественной эстетикой и 3D-подгонкой.", p3t: "Лазерное отбеливание зубов", p3d: "Сеанс 60 минут холодным светом Philips Zoom. Осветление до 6 тонов без чувствительности.", p4t: "Чистка Airflow и диагностика", p4d: "Бережное ультразвуковое удаление камня, полировка и осмотр интраоральной камерой." } }; function setLang(lang, btn) { document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active')); btn.classList.add('active'); document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.getAttribute('data-i18n'); if (dict[lang][key]) el.textContent = dict[lang][key]; }); } </script> 
+<!-- AI Reception Chat Widget START -->
+<style>
+  .chat-fab {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9998;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+    color: #fff;
+    font: 600 14.5px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(13, 148, 136, .35), 0 2px 8px rgba(15, 23, 42, .12);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .chat-fab:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(13, 148, 136, .42), 0 4px 12px rgba(15, 23, 42, .14);
+  }
+  .chat-fab svg { width: 20px; height: 20px; flex-shrink: 0; }
+  .chat-fab-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #5eead4;
+    box-shadow: 0 0 0 3px rgba(94, 234, 212, .3);
+  }
+  .chat-fab.hidden { display: none; }
+
+  .chat-panel {
+    position: fixed;
+    right: 20px;
+    bottom: 84px;
+    z-index: 9999;
+    width: 400px;
+    max-width: calc(100vw - 24px);
+    height: min(640px, calc(100vh - 108px));
+    height: min(640px, calc(100dvh - 108px));
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(13, 148, 136, .22), 0 2px 10px rgba(15, 23, 42, .08);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #0f172a;
+    text-align: left;
+  }
+  .chat-panel.open { display: flex; animation: chatPopIn .2s ease-out; }
+  @keyframes chatPopIn {
+    from { opacity: 0; transform: translateY(12px) scale(.98); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .chat-header {
+    background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+    color: #fff;
+    padding: 15px 16px 13px;
+    padding-top: max(15px, env(safe-area-inset-top));
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+  .chat-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .18);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .chat-avatar svg { width: 22px; height: 22px; }
+  .chat-title { flex: 1; min-width: 0; }
+  .chat-title h2 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #fff;
+    line-height: 1.25;
+  }
+  .chat-title p {
+    margin: 2px 0 0;
+    font-size: 12px;
+    opacity: .92;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #fff;
+  }
+  .chat-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #5eead4;
+    box-shadow: 0 0 0 3px rgba(94, 234, 212, .3);
+    flex-shrink: 0;
+  }
+  .chat-icon-btn {
+    background: rgba(255, 255, 255, .15);
+    border: 0;
+    color: #fff;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: background .15s;
+    flex-shrink: 0;
+  }
+  .chat-icon-btn:hover { background: rgba(255, 255, 255, .28); }
+  .chat-icon-btn svg { width: 17px; height: 17px; }
+
+  .chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 14px 8px;
+    background: #f0fdfa;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    scroll-behavior: smooth;
+  }
+  .chat-msg {
+    max-width: 85%;
+    padding: 10px 14px;
+    border-radius: 18px;
+    font-size: 14.5px;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    animation: chatMsgPop .18s ease-out;
+  }
+  .chat-msg.bot {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-bottom-left-radius: 6px;
+    align-self: flex-start;
+    color: #0f172a;
+  }
+  .chat-msg.user {
+    background: #0d9488;
+    color: #fff;
+    border-bottom-right-radius: 6px;
+    align-self: flex-end;
+  }
+  .chat-msg.error {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    align-self: stretch;
+    max-width: 100%;
+    font-size: 13.5px;
+  }
+  .chat-msg a { color: #0f766e; font-weight: 600; text-decoration: underline; }
+  .chat-msg.user a { color: #fff; }
+  @keyframes chatMsgPop {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .chat-retry-btn {
+    margin-top: 8px;
+    border: 0;
+    border-radius: 10px;
+    padding: 7px 12px;
+    background: #fff;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    font: 600 13px/1.2 inherit;
+    cursor: pointer;
+  }
+  .chat-retry-btn:hover { background: #fee2e2; }
+
+  .chat-typing {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+    padding: 14px 16px;
+  }
+  .chat-typing span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #94a3b8;
+    animation: chatBlink 1.2s infinite;
+  }
+  .chat-typing span:nth-child(2) { animation-delay: .2s; }
+  .chat-typing span:nth-child(3) { animation-delay: .4s; }
+  @keyframes chatBlink {
+    0%, 80%, 100% { opacity: .3; transform: translateY(0); }
+    40% { opacity: 1; transform: translateY(-3px); }
+  }
+
+  .chat-quick {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 4px 0 6px;
+  }
+  .chat-chip {
+    border: 1px solid #0d9488;
+    color: #0f766e;
+    background: #fff;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all .15s;
+    font-family: inherit;
+  }
+  .chat-chip:hover { background: #0d9488; color: #fff; }
+
+  .chat-composer {
+    display: flex;
+    gap: 8px;
+    padding: 10px 12px;
+    border-top: 1px solid #e2e8f0;
+    background: #fff;
+    align-items: flex-end;
+    flex-shrink: 0;
+  }
+  .chat-composer textarea {
+    flex: 1;
+    resize: none;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 14.5px;
+    max-height: 110px;
+    outline: none;
+    transition: border-color .15s, box-shadow .15s;
+    line-height: 1.35;
+    color: #0f172a;
+    background: #fff;
+  }
+  .chat-composer textarea:focus {
+    border-color: #0d9488;
+    box-shadow: 0 0 0 3px #ccfbf1;
+  }
+  .chat-send {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 0;
+    background: #0d9488;
+    color: #fff;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    transition: background .15s, opacity .15s;
+  }
+  .chat-send:hover { background: #0f766e; }
+  .chat-send:disabled { opacity: .45; cursor: not-allowed; }
+  .chat-send svg { width: 17px; height: 17px; }
+
+  .chat-footer-note {
+    text-align: center;
+    font-size: 11px;
+    color: #64748b;
+    padding: 0 8px 8px;
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+    background: #fff;
+    flex-shrink: 0;
+  }
+  .chat-footer-note b { color: #0f766e; font-weight: 600; }
+
+  @media (max-width: 480px) {
+    .chat-fab { right: 14px; bottom: 14px; padding: 11px 15px; }
+    .chat-panel {
+      inset: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      max-width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      border-radius: 0;
+    }
+  }
+</style>
+
+<button class="chat-fab" id="chatFab" type="button" aria-label="Open AI receptionist chat">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M7 3c-2.5 0-4 2-4 4.5 0 2 1 3.5 1.5 5.5.6 2.4.8 8 3 8 1.8 0 1.6-5 4.5-5s2.7 5 4.5 5c2.2 0 2.4-5.6 3-8 .5-2 1.5-3.5 1.5-5.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/>
+  </svg>
+  <span class="chat-fab-dot" aria-hidden="true"></span>
+  <span id="chatFabLabel">AI Reception</span>
+</button>
+
+<section class="chat-panel" id="chatPanel" role="dialog" aria-label="My Khe International Dental AI Reception">
+  <div class="chat-header">
+    <div class="chat-avatar" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 3c-2.5 0-4 2-4 4.5 0 2 1 3.5 1.5 5.5.6 2.4.8 8 3 8 1.8 0 1.6-5 4.5-5s2.7 5 4.5 5c2.2 0 2.4-5.6 3-8 .5-2 1.5-3.5 1.5-5.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/>
+      </svg>
+    </div>
+    <div class="chat-title">
+      <h2>My Khe International Dental</h2>
+      <p><span class="chat-dot"></span><span id="chatStatusText">AI receptionist · online 24/7</span></p>
+    </div>
+    <button class="chat-icon-btn" id="chatResetBtn" type="button" title="New conversation" aria-label="New conversation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>
+      </svg>
+    </button>
+    <button class="chat-icon-btn" id="chatCloseBtn" type="button" title="Close chat" aria-label="Close chat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+  <form class="chat-composer" id="chatComposer">
+    <textarea id="chatInput" rows="1" placeholder="Type your question…" aria-label="Message"></textarea>
+    <button class="chat-send" id="chatSendBtn" type="submit" aria-label="Send">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/>
+      </svg>
+    </button>
+  </form>
+  <div class="chat-footer-note">Powered by <b>Verblike</b> · AI may make mistakes</div>
+</section>
+
+<script>
+(() => {
+  const CHAT_API_URL = 'https://chatcms-clinic-bot.prozhmaxxviet.workers.dev/api/chat';
+  const MAX_HISTORY = 30;
+
+  const LOCALES = {
+    en: {
+      fab: 'AI Reception',
+      status: 'AI receptionist · online 24/7',
+      placeholder: 'Type your question…',
+      welcome: "Hi! 👋 I'm the AI receptionist of My Khe International Dental Clinic. I can help with prices, opening hours and booking. How can I help you today?",
+      quick: ['How much is a dental implant?', 'Do doctors speak English?', 'Book an appointment'],
+      retry: 'Try again',
+      errNetwork: '<b>No connection to the assistant.</b> Check your internet and try again.',
+      errRate: '<b>Too many requests.</b> Please wait a moment and try again.',
+      errGeneric: '<b>Something went wrong.</b> Please try again.'
+    },
+    vi: {
+      fab: 'Trợ lý AI',
+      status: 'Lễ tân AI · trực tuyến 24/7',
+      placeholder: 'Nhập câu hỏi của bạn…',
+      welcome: 'Xin chào! 👋 Tôi là trợ lý AI của Nha khoa Quốc tế Mỹ Khê. Tôi có thể tư vấn bảng giá, giờ mở cửa và đặt lịch hẹn. Bạn cần hỗ trợ gì hôm nay?',
+      quick: ['Trồng răng Implant giá bao nhiêu?', 'Bác sĩ có nói tiếng Anh không?', 'Đặt lịch khám'],
+      retry: 'Thử lại',
+      errNetwork: '<b>Không kết nối được với trợ lý.</b> Vui lòng kiểm tra mạng và thử lại.',
+      errRate: '<b>Quá nhiều yêu cầu.</b> Vui lòng đợi một lát rồi thử lại.',
+      errGeneric: '<b>Đã xảy ra lỗi.</b> Vui lòng thử lại.'
+    },
+    ru: {
+      fab: 'AI-ассистент',
+      status: 'AI-администратор · онлайн 24/7',
+      placeholder: 'Напишите ваш вопрос…',
+      welcome: 'Здравствуйте! 👋 Я AI-администратор клиники My Khe International Dental. Подскажу цены, график работы и помогу с записью. Чем помочь?',
+      quick: ['Сколько стоит имплант?', 'Есть ли русскоязычный врач?', 'Записаться на приём'],
+      retry: 'Повторить',
+      errNetwork: '<b>Нет связи с ассистентом.</b> Проверьте интернет и попробуйте снова.',
+      errRate: '<b>Слишком много запросов.</b> Подождите минуту и повторите.',
+      errGeneric: '<b>Произошла ошибка.</b> Попробуйте ещё раз.'
+    }
+  };
+
+  let currentLang = 'en';
+  let history = [];
+  let busy = false;
+
+  const $ = (id) => document.getElementById(id);
+  const fabEl = $('chatFab');
+  const panelEl = $('chatPanel');
+  const messagesEl = $('chatMessages');
+  const inputEl = $('chatInput');
+  const sendBtn = $('chatSendBtn');
+  const fabLabelEl = $('chatFabLabel');
+  const statusTextEl = $('chatStatusText');
+
+  function getLoc() {
+    return LOCALES[currentLang] || LOCALES.en;
+  }
+
+  function escapeHtml(s) {
+    return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function formatText(text) {
+    let html = escapeHtml(text);
+    html = html.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+    html = html.replace(/(^|[\s(])\*(?!\s)(.+?)\*(?=[\s).,!?]|$)/gm, '$1<i>$2</i>');
+    html = html.replace(/\bhttps?:\/\/[^\s<]+[^\s<.,!?)]/g, (url) => `<a href="${url}" target="_blank" rel="noopener">${url}</a>`);
+    html = html.replace(/\+84[\s-]?905[\s-]?123[\s-]?456/g, (num) => `<a href="https://wa.me/84905123456" target="_blank" rel="noopener">${num}</a>`);
+    html = html.replace(/(^|[^\d+])(0905[\s.-]?123[\s.-]?456)(?!\d)/g, (m, pre, num) => `${pre}<a href="https://zalo.me/84905123456" target="_blank" rel="noopener">${num}</a>`);
+    return html;
+  }
+
+  function scrollDown() {
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+
+  function addMessage(role, text) {
+    const div = document.createElement('div');
+    div.className = 'chat-msg ' + (role === 'user' ? 'user' : 'bot');
+    div.innerHTML = formatText(text);
+    messagesEl.appendChild(div);
+    scrollDown();
+  }
+
+  function addError(html) {
+    const div = document.createElement('div');
+    div.className = 'chat-msg error';
+    div.innerHTML = html;
+    const btn = document.createElement('button');
+    btn.className = 'chat-retry-btn';
+    btn.type = 'button';
+    btn.textContent = getLoc().retry;
+    btn.onclick = () => {
+      div.remove();
+      requestReply();
+    };
+    div.appendChild(document.createElement('br'));
+    div.appendChild(btn);
+    messagesEl.appendChild(div);
+    scrollDown();
+  }
+
+  function showTyping() {
+    const div = document.createElement('div');
+    div.className = 'chat-msg bot chat-typing';
+    div.id = 'chatTyping';
+    div.innerHTML = '<span></span><span></span><span></span>';
+    messagesEl.appendChild(div);
+    scrollDown();
+  }
+
+  function hideTyping() {
+    const el = $('chatTyping');
+    if (el) el.remove();
+  }
+
+  function renderQuick() {
+    const wrap = document.createElement('div');
+    wrap.className = 'chat-quick';
+    wrap.id = 'chatQuick';
+    getLoc().quick.forEach((q) => {
+      const b = document.createElement('button');
+      b.className = 'chat-chip';
+      b.type = 'button';
+      b.textContent = q;
+      b.onclick = () => send(q);
+      wrap.appendChild(b);
+    });
+    messagesEl.appendChild(wrap);
+  }
+
+  function removeQuick() {
+    const q = $('chatQuick');
+    if (q) q.remove();
+  }
+
+  function startConversation() {
+    history = [];
+    messagesEl.innerHTML = '';
+    addMessage('model', getLoc().welcome);
+    renderQuick();
+  }
+
+  function applyLocale(lang) {
+    if (LOCALES[lang]) {
+      currentLang = lang;
+    }
+    const loc = getLoc();
+    fabLabelEl.textContent = loc.fab;
+    statusTextEl.textContent = loc.status;
+    inputEl.placeholder = loc.placeholder;
+    if (history.length === 0 && !busy) {
+      startConversation();
+    }
+  }
+
+  function openChat() {
+    panelEl.classList.add('open');
+    fabEl.classList.add('hidden');
+    scrollDown();
+    setTimeout(() => inputEl.focus(), 50);
+  }
+
+  function closeChat() {
+    panelEl.classList.remove('open');
+    fabEl.classList.remove('hidden');
+  }
+
+  function toContents() {
+    return history.slice(-MAX_HISTORY).map((m) => ({ role: m.role, parts: [{ text: m.text }] }));
+  }
+
+  function setBusy(v) {
+    busy = v;
+    sendBtn.disabled = v;
+  }
+
+  async function requestReply() {
+    setBusy(true);
+    showTyping();
+    try {
+      const res = await fetch(CHAT_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ contents: toContents() })
+      });
+      const data = await res.json().catch(() => null);
+      hideTyping();
+
+      if (!res.ok || !data || !data.reply) {
+        if (res.status === 429) {
+          addError(getLoc().errRate);
+        } else {
+          const detail = data && data.error && data.error.message ? `<br><small>${escapeHtml(data.error.message)}</small>` : '';
+          addError(getLoc().errGeneric + detail);
+        }
+        return;
+      }
+
+      history.push({ role: 'model', text: data.reply });
+      addMessage('model', data.reply);
+    } catch (_) {
+      hideTyping();
+      addError(getLoc().errNetwork);
+    } finally {
+      setBusy(false);
+      inputEl.focus();
+    }
+  }
+
+  function send(text) {
+    const clean = (text || '').trim();
+    if (!clean || busy) return;
+    removeQuick();
+    const last = history[history.length - 1];
+    if (last && last.role === 'user') {
+      last.text += '\n' + clean;
+    } else {
+      history.push({ role: 'user', text: clean });
+    }
+    addMessage('user', clean);
+    inputEl.value = '';
+    autoGrow();
+    requestReply();
+  }
+
+  function autoGrow() {
+    inputEl.style.height = 'auto';
+    inputEl.style.height = Math.min(inputEl.scrollHeight, 110) + 'px';
+  }
+
+  inputEl.addEventListener('input', autoGrow);
+  inputEl.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+      e.preventDefault();
+      send(inputEl.value);
+    }
+  });
+  $('chatComposer').addEventListener('submit', (e) => {
+    e.preventDefault();
+    send(inputEl.value);
+  });
+  fabEl.addEventListener('click', openChat);
+  $('chatCloseBtn').addEventListener('click', closeChat);
+  $('chatResetBtn').addEventListener('click', () => {
+    if (!busy) startConversation();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && panelEl.classList.contains('open')) {
+      closeChat();
+    }
+  });
+
+  const origSetLang = window.setLang;
+  window.setLang = function(lang, btn) {
+    if (typeof origSetLang === 'function') {
+      origSetLang(lang, btn);
+    }
+    applyLocale(lang);
+  };
+
+  applyLocale('en');
+})();
+</script>
+<!-- AI Reception Chat Widget END -->
+</body> </html>
